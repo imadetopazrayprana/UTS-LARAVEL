@@ -14,7 +14,8 @@ class Barang extends Model
         'stok',
         'harga',
         'kategori_id',
-        'gambar',
+        'gambar',     // Jangan lupa ini
+        // 'deskripsi',  // Dan ini
     ];
 
     public function kategori()
